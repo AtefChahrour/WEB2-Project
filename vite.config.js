@@ -4,5 +4,5 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/online-bookstore/", // <- add this line, repo name between slashes
+  base: "WEB2-Project", // <- add this line, repo name between slashes
 });
